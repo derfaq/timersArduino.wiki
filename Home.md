@@ -1,5 +1,5 @@
 # Introducción
-### ¿Que es y para que sirve un timer?
+### ¿Qué es y para que sirve un timer?
   Algunas definiciones:
    >A timer is a specialized type of clock for measuring time intervals.  
  Un temporizador es un tipo de reloj especializado para medir intervalos de tiempo. -[Wiki::Timer](https://en.wikipedia.org/wiki/Timer)
