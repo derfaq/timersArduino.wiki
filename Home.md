@@ -10,6 +10,8 @@
 
   Por lo tanto, para todo lo que tenga que ver con el tiempo y una acción asociada a él, vamos a necesitar un timer. De hecho estamos **rodeados** de timers: cuando ponemos la alarma para despertarnos, cuando ponemos a calentar la comida al microondas, cuando contamos el tiempo en un partido de basquet (de fútbol también, pero en el basquet el tiempo es pasión y profesión), etc; sí, también para disparar una cámara fotográfica o una carga explosiva (gracias RAE). 
 
+  [![Timers y basket una buena combinación](https://img.youtube.com/vi/mE0ptkNYVRI/0.jpg)](https://www.youtube.com/watch?v=mE0ptkNYVRI)
+
   En **Arduino** la función mas importante que cumplen es generar las [señales PWM](https://www.arduino.cc/en/Tutorial/PWM) a través de `analogWrite()` en aquellos pines marcados con ~. Más adelante veremos en detalle por qué en esos pines y cómo, la función analogWrite, tiene muy poco de analógica.
  
 ---
