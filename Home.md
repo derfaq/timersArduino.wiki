@@ -24,7 +24,7 @@
 ### Timers en el Arduino UNO
   #### ¿Qué es Arduino?  
   A día de hoy, todavía no encuentro una definición clara de lo que es Arduino. La que más se aproxima proviene de [acá](https://www.arduino.cc/en/Hacking/HomePage), que traducida al criollo vendría a ser:
- > El hardware Arduino esta basado en los [microcontroladores AVR de Atmel](http://www.atmel.com/products/microcontrollers/avr/), en particular en el Arduino UNO en el [ATmega328](http://www.atmel.com/devices/atmega328.aspx). Los sketches de Arduino son basados en C/C++, compilados con el compilador open-source [avr-gcc](http://www.avrfreaks.net/) y linkeados contra la librería open-source [AVR Libc](http://www.nongnu.org/avr-libc/). El lenguaje Arduino proviene de [Wiring](http://wiring.org.co/). El ambiente (IDE) Arduino es basado en [Processing](http://processing.org/) e incluye modificaciones hechas por Wiring.
+ > El hardware Arduino esta basado en los [microcontroladores AVR de Atmel](http://www.atmel.com/products/microcontrollers/avr/), en particular el Arduino UNO en el [ATmega328](http://www.atmel.com/devices/atmega328.aspx). Los sketches de Arduino son basados en C/C++, compilados con el compilador open-source [avr-gcc](http://www.avrfreaks.net/) y linkeados contra la librería open-source [AVR Libc](http://www.nongnu.org/avr-libc/). El lenguaje Arduino proviene de [Wiring](http://wiring.org.co/). El ambiente (IDE) Arduino es basado en [Processing](http://processing.org/) e incluye modificaciones hechas por Wiring.
 
  En esta guía, nos vamos a centrar en el Arduino UNO, pero los conceptos van a valer también para otras placas con arquitectura AVR, e incluso con otras arquitecturas.
 
