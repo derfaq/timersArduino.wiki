@@ -29,7 +29,6 @@
  > El hardware Arduino esta basado en los [microcontroladores AVR de Atmel](http://www.atmel.com/products/microcontrollers/avr/), en particular el Arduino UNO en el [ATmega328](http://www.atmel.com/devices/atmega328.aspx). Los sketches de Arduino son basados en C/C++, compilados con el compilador open-source [avr-gcc](http://www.avrfreaks.net/) y linkeados contra la librería open-source [AVR Libc](http://www.nongnu.org/avr-libc/). El lenguaje Arduino proviene de [Wiring](http://wiring.org.co/). El ambiente (IDE) Arduino es basado en [Processing](http://processing.org/) e incluye modificaciones hechas por Wiring.
 
  En esta guía, nos vamos a centrar en el Arduino UNO, pero los conceptos van a valer también para otras placas con arquitectura AVR.
-<<<<<<< HEAD
 
  #### Arduino UNO y ATmega328
  Dejando de lado la cadena de trabajo (toolchain), a nivel hardware lo que tenemos en el Arduino UNO es un puente USB-Serial, basado en el ATmega16u2, conectado al ATmega328 propiamente dicho. Para poder programarlo, éste viene pre-programado con un *bootloader*.  
@@ -37,11 +36,10 @@
  Los pines del Arduino están conectados a los pines ATmega328, y es importante a partir de ahora saber a que pin del microcontrolador corresponde un pin del Arduino, es decir el pinout o mejor dicho el [Pin Mapping](https://www.arduino.cc/en/Hacking/PinMapping168), para eso nada mejor que una imagen:
  [pinout arduino uno](http://forum.arduino.cc/index.php?action=dlattach;topic=146315.0;attach=90365)
 
- #### ATmega328 y Timers
+ #### ATmega328 y Timers  
+
  El ATmega328, no solo tiene incorporado un puerto serie, posee muchos modulos hardware especializados en realizar diversas tareas. Y por supuesto, trae incorporados timers, para ser más precisos tres: timer 0, timer 1 y timer 2. Los podemos ver en el diagrama de bloques del ATmega328, que se encuentra en la [hoja de datos/datasheet](http://www.atmel.com/Images/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf), a partir de ahora herramienta fundamental también.
  [digarama de bloques](/images/block-diagram-timers.png)
  Como podemos ver, los timers ocupan un lugar importante en el microcontrolador, no es para menos: se usan en infinidad de tareas, desde llevar la cuenta de la fecha y hora a controlar servomotores.
-=======
 
   #### Arduino UNO y ATmega328
->>>>>>> refs/remotes/origin/master
